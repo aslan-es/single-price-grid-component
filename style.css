@@ -1,0 +1,135 @@
+:root {
+  --font-main: "Karla", sans-serif;
+  --weight-regular: 400;
+  --weight-bold: 700;
+  --main-font-size: 1rem;
+
+  --primary-teal: hsl(179, 62%, 43%);
+  --primary-green: hsl(71, 73%, 54%);
+
+  --neutral-teal: hsl(204, 43%, 93%);
+  --neutral-gray: hsl(218, 22%, 67%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--neutral-teal);
+  font-size: var(--main-font-size);
+  font-family: var(--font-main);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.main {
+  background-color: #fff;
+  border-radius: 6px;
+  max-width: 650px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.box1 {
+  padding: 2.5rem;
+}
+.box2 {
+  padding: 2.5rem;
+  background-color: var(--primary-teal);
+  color: #fff;
+}
+.box3 {
+  padding: 2.5rem;
+  background-color: hsl(from var(--primary-teal) h s calc(l + 2.5));
+  color: #fff;
+}
+
+.box1 h1 {
+  color: var(--primary-teal);
+  font-weight: var(--weight-bold);
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.services {
+  color: var(--primary-green);
+  font-weight: var(--weight-bold);
+  margin-bottom: 1rem;
+}
+.discription {
+  color: var(--neutral-gray);
+  line-height: 1.5;
+}
+
+.box2 h2 {
+  font-size: 1.25rem;
+  font-weight: var(--weight-bold);
+  margin-bottom: 1rem;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  gap: 0.5rem;
+}
+
+.value {
+  font-size: 2rem;
+  font-weight: var(--weight-bold);
+}
+
+.duration {
+  font-size: 1rem;
+  color: var(--neutral-teal);
+}
+.accessibility {
+  margin-bottom: 1.5em;
+  font-weight: var(--weight-regular);
+}
+
+.btn {
+  width: 100%;
+  padding: 1rem;
+  color: #fff;
+  background-color: var(--primary-green);
+  font-family: inherit;
+  font-weight: var(--weight-bold);
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+}
+.btn:hover {
+  background-color: hsl(from var(--primary-green) h s calc(l - 10));
+}
+.box3 h2 {
+  font-size: 1.25rem;
+  font-weight: var(--weight-bold);
+  margin-bottom: 1rem;
+}
+.reasons li {
+  list-style-type: none;
+  font-size: 0.85rem;
+  margin-bottom: 0.2rem;
+  color: var(--neutral-teal);
+  font-weight: var(--weight-regular);
+}
+
+@media screen and (min-width: 600px) {
+  .main {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .box1 {
+    grid-column: 1 / 3;
+  }
+}
